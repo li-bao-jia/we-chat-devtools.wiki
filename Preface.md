@@ -1,0 +1,13 @@
+(Translation software translation, mistakes, please understand)
+
+    The popularity of WeChat small programs has promoted the birth of small programs in the industry, but also increased the difficulty of small program maintenance and management. Especially for development companies, small program iteration, new function release, source code leakage, etc. need to be handled rigorously. In the early days, one click publishing of applets can be done through WeChat open platform. As the development platform increases the number of times of monthly review limit, we have to find a way to deal with how to upload applets for multiple customers. Artificial? Developers account binding, staff changes, source code security are facing great challenges!
+
+    微信小程序的火热，促使了行行业业的小程序诞生，同时也增加小程序维护、管理的难度。特别针对开发公司，小程序迭代、新功能发布、源码外泄等都需要严谨处理。早期，可以通过微信开放平台做一键发布小程序，随着开发平台增加当月提审限额次数，不得不想办法处理如何为多客户上传小程序。人工吗？开发者账户的绑定，员工的变动，源码的安全性都面临的很大的挑战！
+
+    From [official WeChat document] (https://developers.weixin.qq.com/miniprogram/dev/framework/), we can see that the developer tools used in the process of small program development can log in, preview, upload and other operations through the "command line" or "HTTP" request instruction tool, so we can realize semi-automatic publishing of small programs and avoid source code leakage. I checked some relevant materials on the Internet, like the publishing and implementation principle of micro engine applet, and determined my own ideas, which can be realized. In the spirit of not building wheels repeatedly, I intend to write an open source project, hoping to provide some ideas for partners who are studying in this field, and provide a quick solution for companies who are in a hurry to deal with the problem of small program upload.
+
+    从[微信官方文档](https://developers.weixin.qq.com/miniprogram/dev/framework/)中，我们可以看到，小程序开发过程中使用的开发者工具可以通过 “命令行” 或 ”HTTP“ 请求指示工具进行登录、预览、上传等操作，因此我们可以实现小程序半自动化发布，也避免了源码外泄。在网上查了一些相关资料，类似【微擎小程序发布、实现原理】，确定了自己的想法，这是可以实现的。本着不重复造轮子的心态，打算着手写一个开源的项目，希望可以为正在这方面研究的伙伴提供一些思路，为一些着急处理小程序上传苦恼的公司提供一份快速的解决方案。
+
+    I tried to write an open source project for the first time. I have no relevant experience or guidance from my predecessors. I hope you can make progress step by step. Please forgive me for the shortcomings. Also very welcome the friends who are interested to maintain together, study together and help each other, also hope this project can really help the friends and companies who need to use.
+
+    第一次尝试着手写一个开源项目，没有相关的经验，也没有前辈在身边指导，一步步慢慢摸索前进，不足之处望请见谅。也很欢迎感兴趣的朋友一起来维护，共同学习互助，也希望这个项目能真真切切的帮助需要使用的朋友、公司。
